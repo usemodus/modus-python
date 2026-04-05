@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling>=1.0.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "usemodus"
+version = "0.0.1"
+description = "Modus SDK — product intelligence for developers. Error tracking, session replay, deploy reports."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.8"
+authors = [
+  { name = "Modus", email = "team@usemodus.co" },
+]
+keywords = [
+  "error-tracking",
+  "session-replay",
+  "monitoring",
+  "observability",
+]
+classifiers = [
+  "Development Status :: 1 - Planning",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Bug Tracking",
+  "Programming Language :: Python :: 3",
+]
+
+[project.urls]
+Homepage = "https://usemodus.co"
+Repository = "https://github.com/usemodus/modus-python"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/usemodus"]
